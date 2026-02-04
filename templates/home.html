@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles/style.css') }}">
+    <title>Sentiment Analysis</title>
+
+</head>
+<body>
+<div class="container">
+    <div class="container-lg">
+        <h1><b>SENTIMENT ANALYSIS</b></h1>
+        <form method="POST" class="form">
+            <input type="text" name="inp" placeholder="Enter text for sentiment analysis" required><br>
+            <button type="submit">Analyze</button>
+        </form>
+        <div class="output">
+            <h2 class="{{sentiment}}">{{message}}</h2>
+        </div>
+        
+    </div>
+    
+</div>
+</body>
+</html>
